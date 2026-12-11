@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<RecipeDef>
@@ -24,7 +24,7 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>tequila</li>
+						<li>Alcohol_Tequila</li>
 					</thingDefs>
 				</filter>
 				<count>1</count>
@@ -36,7 +36,7 @@
 		<fixedIngredientFilter>
 			<thingDefs>
 				<li>RottedMush</li>
-				<li>tequila</li>
+				<li>Alcohol_Tequila</li>
 			</thingDefs>
 		</fixedIngredientFilter>
 		<skillRequirements>

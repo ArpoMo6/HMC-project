@@ -59,7 +59,7 @@
 		<apparelRequired>
 			<li>HMC_Iguf_Armour</li>
 			<li>HMC_Iguf_Helmet</li>
-			<li>Apparello_GSkinSpacer</li>
+			<li>Apparel_Cryptosuit</li>
 			<li>CE_Apparel_TacVest</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -121,7 +121,7 @@
 		<apparelRequired>
 			<li>HMC_Iguf_Armour</li>
 			<li>HMC_Iguf_Helmet</li>
-			<li>Apparello_GSkinSpacer</li>
+			<li>Apparel_Cryptosuit</li>
 			<li>CE_Apparel_Backpack</li>
 			<li>CE_Apparel_TacVest</li>
 		</apparelRequired>
@@ -168,7 +168,7 @@
 		<apparelRequired>
 			<li>HMC_Iguf_Armour</li>
 			<li>HMC_Iguf_Helmet</li>
-			<li>Apparello_GSkinSpacer</li>
+			<li>Apparel_Cryptosuit</li>
 			<li>CE_Apparel_Backpack</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -214,7 +214,7 @@
 		<apparelRequired>
 			<li>HMC_Iguf_Armour</li>
 			<li>HMC_Iguf_Bascinet</li>
-			<li>Apparello_GSkinSpacer</li>
+			<li>Apparel_Cryptosuit</li>
 			<li>CE_Apparel_Backpack</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -262,7 +262,7 @@
 		<apparelRequired>
 			<li>HMC_Iguf_Armour</li>
 			<li>HMC_Iguf_Bascinet</li>
-			<li>Apparello_GSkinSpacer</li>
+			<li>Apparel_Cryptosuit</li>
 			<li>CE_Apparel_Backpack</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>

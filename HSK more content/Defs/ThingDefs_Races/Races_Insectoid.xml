@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
 	<ThingDef ParentName="InstectoidBase">
@@ -19,6 +19,7 @@
 			<MeleeCritChance>0.1</MeleeCritChance>
 			<MeleeParryChance>0.05</MeleeParryChance>
 			<PainShockThreshold>0.85</PainShockThreshold>
+			<Wildness>0.9</Wildness>
 		</statBases>
 		<tools>
 			<li Class="CombatExtended.ToolCE">
@@ -121,7 +122,6 @@
 			<useMeatFrom>Megaspider</useMeatFrom>
 			<fleshType>Insectoid</fleshType>
 			<bloodDef>Filth_BloodInsect</bloodDef>
-			<wildness>0.9</wildness>
 			<manhunterOnTameFailChance>0.4</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>0.3</manhunterOnDamageChance>
 			<lifeExpectancy>12</lifeExpectancy>
@@ -151,7 +151,6 @@
 			<li Class="CombatExtended.RacePropertiesExtensionCE">
 				<bodyShape>Quadruped</bodyShape>
 			</li>
-			<li Class="SK.InsectoidExtension"/>
 		</modExtensions>
 	</ThingDef>
 

@@ -1,6 +1,6 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<FactionDef ParentName="SK_HumanFactionBase">
+	<FactionDef ParentName="FactionBase">
 		<defName>IgufHMC</defName>
 		<label>I.G.U.F.</label>
 		<description>An idealistic ultratech faction of oppressors of all living things. It was created on the basis of an ancient ultra-technological honey club after a tragic fall from an invasion of mystical winged bombers.</description>
@@ -116,7 +116,7 @@
 			<thingDefs>
 				<li>AlphaPoly</li>
 				<li>StelliteAlloy</li>
-				<li>TitaniumBar</li>
+				<li>Titanium</li>
 				<li>Hyperweave</li>
 				<li MayRequire="ArpoMo6.HMC.bizmat">GammaPoly</li>
 			</thingDefs>

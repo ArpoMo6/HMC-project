@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  <ThingDef ParentName="SK_ResourceBase">
+  <ThingDef ParentName="ResourceBase">
     <defName>Leather_Shark</defName>
     <label>shark leather</label>
     <description>Thick blubbery shark leather. This thick skin insulates and protects very well.</description>

@@ -3,7 +3,7 @@
 
 	<!-- ======================= Penguin =============================== -->
 
-	<ThingDef ParentName="SK_AnimalThingBase">
+	<ThingDef ParentName="AnimalThingBase">
 		<defName>HMC_Penguin</defName>
 		<label>penguin</label>
 		<description>An aquatic, flightless bird, only found in arctic regions. Often seen in massive flocks, penguins are fierce when cornered, and can quickly overrun any hunter incompetent enough to get close to them.</description>
@@ -16,6 +16,7 @@
 			<FilthRate>4</FilthRate>
 			<MeleeDodgeChance>0.01</MeleeDodgeChance>
 			<MeleeCritChance>0.01</MeleeCritChance>
+			<Wildness>0.70</Wildness>
 		</statBases>
 		<tools>
 			<li Class="CombatExtended.ToolCE">
@@ -87,7 +88,6 @@
 			<baseHealthScale>0.8</baseHealthScale>
 			<baseHungerRate>0.10</baseHungerRate>
 			<foodType>CarnivoreAnimal</foodType>
-			<wildness>0.70</wildness>
 			<lifeExpectancy>50</lifeExpectancy>
 			<useMeatFrom>Elephant</useMeatFrom>
 			<manhunterOnTameFailChance>0.16</manhunterOnTameFailChance>
@@ -126,7 +126,7 @@
 		</tradeTags>
 	</ThingDef>
 
-	<PawnKindDef ParentName="SK_AnimalKindBase">
+	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>HMC_Penguin</defName>
 		<label>penguin</label>
 		<labelPlural>penguins</labelPlural>

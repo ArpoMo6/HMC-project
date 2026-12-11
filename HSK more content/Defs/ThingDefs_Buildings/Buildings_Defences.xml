@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ThingDef ParentName="SK_BuildingBase">
+	<ThingDef ParentName="BuildingBase">
 		<defName>HMC_Parapet</defName>
 		<label>parapet</label>
 		<!-- <thingClass>SK.Building_Embrasure</thingClass> -->
@@ -46,7 +46,7 @@
 			<paintable>true</paintable>
 		</building>
 		<description>A waist-high stone wall built for defense.</description>
-		<placingDraggableDimensions>1</placingDraggableDimensions>
+		<drawStyleCategory>Walls</drawStyleCategory>
 		<rotatable>false</rotatable>
 		<coversFloor>true</coversFloor>
 		<holdsRoof>true</holdsRoof>

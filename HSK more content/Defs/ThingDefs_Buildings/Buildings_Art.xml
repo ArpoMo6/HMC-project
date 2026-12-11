@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ThingDef ParentName="SK_SculptureBase">
+	<ThingDef ParentName="SculptureBase">
 		<defName>Strong_leader_HMC</defName>
 		<label>strong leader sculpture</label>
 		<uiIconPath>Things/Building/Art/strongleaderIcon</uiIconPath>

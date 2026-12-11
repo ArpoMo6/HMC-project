@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<FactionDef ParentName="SK_HumanFactionBase">
+	<FactionDef ParentName="FactionBase">
 		<defName>HMC_KotRB</defName>
 		<label>Knights of the round barrel</label>
 		<pawnSingular>knight</pawnSingular>
@@ -94,7 +94,7 @@
 			<li>KingdomHessian</li>
 		</fixedLeaderKinds>
 		<allowedArrivalTemperatureRange>-35~40</allowedArrivalTemperatureRange>
-		<raidLootMaker>MedievalRaidLootMaker</raidLootMaker>
+		<raidLootMaker>HMC_KotRB_RaidLootMaker</raidLootMaker>
 		<raidCommonalityFromPointsCurve>
 			<points>
 				<li>(0, 0)</li>
@@ -241,7 +241,7 @@
 	</FactionDef>
 
 	<ThingSetMakerDef>
-		<defName>MedievalRaidLootMaker</defName>
+		<defName>HMC_KotRB_RaidLootMaker</defName>
 		<root Class="ThingSetMaker_MarketValue">
 			<fixedParams>
 				<filter>
