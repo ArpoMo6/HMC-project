@@ -1,14 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 
-	<StoneSlingBall_HMC.label>каменный снаряд пращи</StoneSlingBall_HMC.label>
-	<StoneSlingBall_HMC.labelShort>камень</StoneSlingBall_HMC.labelShort>
-	<StoneSlingBall_HMC.description>Обыкновенные камни, которые можно метать с помощью пращи.</StoneSlingBall_HMC.description>
-
-	<MetallicSlingBall_HMC.label>металлический снаряд пращи</MetallicSlingBall_HMC.label>
-	<MetallicSlingBall_HMC.labelShort>железка</MetallicSlingBall_HMC.labelShort>
-	<MetallicSlingBall_HMC.description>Обыкновенные железки, которые можно метать с помощью пращи.</MetallicSlingBall_HMC.description>
-
 	<BallSolid_HMC.label>пушечное ядро</BallSolid_HMC.label>
 	<BallSolid_HMC.labelShort>ядро</BallSolid_HMC.labelShort>
 	<BallSolid_HMC.description>Обычное металлическое ядро с пороховым зарядом.</BallSolid_HMC.description>
