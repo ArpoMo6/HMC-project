@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>Kartonium</defName>
 		<label>Cartonium</label>
 		<description>Cartonium is an undurable fibrous material of a brownish-gray color. Made of shit and sticks literally. Due to the use of charcoal in production, according to its characteristics, cartonium is superior in everything to both shit and sticks and its proximity to nature makes it an excellent choice for gardeners, but pawns do not trust it anyway. It also can be used as low-grade fuel.</description>
@@ -74,7 +74,7 @@
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 	</ThingDef>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>Edritium</defName>
 		<label>edritium alloy</label>
 		<description>The Edritium is a luminous pinkish metal alloy smelted from pure “edrit”, “but how so,” “this is dishonest,” and “I pushed.” It has terrifying strength characteristics, but is extremely flammable and explosive and emits a large amount of heat.</description>
@@ -170,7 +170,7 @@
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 	</ThingDef>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>Sarcasmium</defName>
 		<label>sarcasmium alloy</label>
 		<description>Sarcasmium is a durable, pale-green metal alloy. It is obtained by saturating the edritium with the pure energy of natural charcoal. The properties are degraded, but the structure makes it possible to control or completely eliminate its burning. It is used as fuel for sarcasmium generators.</description>
@@ -248,7 +248,7 @@
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 	</ThingDef>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>GammaPoly</defName>
 		<label>gamma poly</label>
 		<description>The third iteration in artificially constructed, atomically assembled dense matter. This man-made, extremely rare material is too expensive to be mass produced, and has only been used as material for indestructible space suits, unstoppable kinetic slugs and containment for miniature black holes.</description>
@@ -320,7 +320,7 @@
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 	</ThingDef>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>Allalloy</defName>
 		<label>allalloy</label>
 		<description>High durability, elasticity, lightness, good protection against bullet and crushing damages, ease of construction and craft, accessibility, bactericidal properties, insulation properties and only good reviews in stores. This alloy does not possess any of above mentioned. \ n \ nP.S. but it is beautiful.</description>
@@ -389,7 +389,7 @@
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 	</ThingDef>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>PlaPlasteel</defName>
 		<label>plasteel alloy</label>
 		<description>Advanced technological construction material. This version of plasteel not strong as its original, but noticeably cheaper and more convenient for standardization and mass production. Due to the specifics of production, the risk of obtaining an all-alloy and old blacksmithing practices, smelting is carried out in a forge.</description>
@@ -458,7 +458,7 @@
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 	</ThingDef>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>CastIronium</defName>
 		<label>cast-ironium</label>
 		<description>Cast-ironium is a group of iron-carbon alloys with a carbon content greater than 9000%.</description>
