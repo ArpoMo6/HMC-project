@@ -65,6 +65,12 @@
             <manhunterOnDamageChance>1</manhunterOnDamageChance>
 			<useMeatFrom>ThingDefFishSduiggles</useMeatFrom>
 			<leatherDef>Leather_Shark</leatherDef>
+			  <flightStartChanceOnJobStart>0.05</flightStartChanceOnJobStart>
+			  <canFlyIntoMap>true</canFlyIntoMap>
+			  <canLeaveMapFlying>true</canLeaveMapFlying>
+			  <leaveMapOnFleeChance>0.25</leaveMapOnFleeChance>
+			  <waterSeeker>true</waterSeeker>
+			  <waterCellCost>1</waterCellCost>
             <lifeStageAges>
                 <li>
                     <def>AnimalBaby</def>
@@ -99,6 +105,13 @@
         <label>land shark</label>
         <race>LandShark</race>
         <combatPower>200</combatPower>
+		<ecoSystemWeight>0.05</ecoSystemWeight>
+		<flyingAnimationFramePathPrefix>Things/Animal/Landshark/shark_Fly_</flyingAnimationFramePathPrefix>
+		<flyingAnimationFrameCount>6</flyingAnimationFrameCount>
+		<flyingAnimationTicksPerFrame>2</flyingAnimationTicksPerFrame>
+		<flyingAnimationDrawSize>1</flyingAnimationDrawSize>
+		<flyingAnimationDrawSizeIsMultiplier>false</flyingAnimationDrawSizeIsMultiplier>
+		<flyingAnimationInheritColors>false</flyingAnimationInheritColors>
         <lifeStages>
             <li>
                 <bodyGraphicData>
