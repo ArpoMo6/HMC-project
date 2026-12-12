@@ -44,7 +44,6 @@ P.S. Данная модификация может вызвать жжение 
 		<li>Taranchuk.PerformanceOptimizer</li>
 		<li>notooshabby.rocketman</li>
 		<li>Krkr.RocketMan</li>
-		<li>hmc.w.a.mr</li>
 	</loadBefore>
 	<loadAfter>
 		<li>brrainz.harmony</li>
