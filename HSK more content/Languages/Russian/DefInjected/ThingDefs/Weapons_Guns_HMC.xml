@@ -3,9 +3,6 @@
 
 	<!-- ====================== Neolitic and medieval ======================= -->
 
-	<HMC_Sling.label>Праща</HMC_Sling.label>
-	<HMC_Sling.description>Обычная праща, сделанная из кожи или ткани и некоторых премудростей примитивных технологий.\nИгнорирует поясные щиты.</HMC_Sling.description>
-
 	<SharknadoGenerator.label>благословение моря</SharknadoGenerator.label>
 	<SharknadoGenerator.description>Старинная статуэтка. Со слов норбальских мудрецов обладает различными эффектами от вызова дождей и провизии, заканчивая целительным эффектом, вплоть до возвращения мертвых к жизни, но странно одно - почему её никто не использовал ранее.</SharknadoGenerator.description>
 
