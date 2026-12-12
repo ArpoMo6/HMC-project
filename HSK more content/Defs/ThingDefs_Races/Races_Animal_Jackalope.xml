@@ -1,6 +1,6 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef Name="BaseJackalope" ParentName="SK_AnimalThingBase" Abstract="True">
+  <ThingDef Name="BaseJackalope" ParentName="AnimalThingBase" Abstract="True">
     <statBases>
       <Mass>1</Mass>
       <MoveSpeed>7.25</MoveSpeed>
@@ -8,6 +8,7 @@
       <MarketValue>40</MarketValue>
       <MeleeDodgeChance>0.15</MeleeDodgeChance>
       <MeleeCritChance>0.15</MeleeCritChance>
+    	<Wildness>0.75</Wildness>
     </statBases>
     <tools>
 	  <li Class="CombatExtended.ToolCE">
@@ -56,7 +57,6 @@
       <useLeatherFrom>Hare</useLeatherFrom>
       <foodType>VegetarianRoughAnimal</foodType>
 	  <manhunterOnDamageChance>0.45</manhunterOnDamageChance>
-      <wildness>0.75</wildness>
       <mateMtbHours>4</mateMtbHours>
       <nuzzleMtbHours>120</nuzzleMtbHours>
       <gestationPeriodDays>8.5</gestationPeriodDays>
@@ -101,7 +101,7 @@
     </modExtensions>
   </ThingDef>
 
-  <PawnKindDef ParentName="SK_AnimalKindBase" Name="JackalopeBase" Abstract="True">
+  <PawnKindDef ParentName="AnimalKindBase" Name="JackalopeBase" Abstract="True">
     <combatPower>25</combatPower>
     <canArriveManhunter>true</canArriveManhunter>
     <ecoSystemWeight>0.25</ecoSystemWeight>

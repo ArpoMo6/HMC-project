@@ -1,17 +1,93 @@
-﻿<Patch>
+<Patch>
 
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/RecipeDef[defName="GrillFishCampfire" or defName="GrillFishCampfireBulk"]/fixedIngredientFilter/thingDefs</xpath>
-		<value>
-			<li>Corpse_LandShark</li>
-		</value>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RecipeDef[defName="GrillFishCampfire"]/fixedIngredientFilter/thingDefs</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfire"]/fixedIngredientFilter/thingDefs</xpath>
+			<value>
+				<li>Corpse_LandShark</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfire"]/fixedIngredientFilter</xpath>
+			<value>
+				<thingDefs>
+					<li>Corpse_LandShark</li>
+				</thingDefs>
+			</value>
+		</nomatch>
 	</Operation>
 
-	<Operation Class="PatchOperationAdd">
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RecipeDef[defName="GrillFishCampfire"]/ingredients/li[1]/filter/thingDefs</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfire"]/ingredients/li[1]/filter/thingDefs</xpath>
+			<value>
+				<li>Corpse_LandShark</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfire"]/ingredients/li[1]/filter</xpath>
+			<value>
+				<thingDefs>
+					<li>Corpse_LandShark</li>
+				</thingDefs>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RecipeDef[defName="GrillFishCampfireBulk"]/fixedIngredientFilter/thingDefs</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfireBulk"]/fixedIngredientFilter/thingDefs</xpath>
+			<value>
+				<li>Corpse_LandShark</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfireBulk"]/fixedIngredientFilter</xpath>
+			<value>
+				<thingDefs>
+					<li>Corpse_LandShark</li>
+				</thingDefs>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RecipeDef[defName="GrillFishCampfireBulk"]/ingredients/li[1]/filter/thingDefs</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfireBulk"]/ingredients/li[1]/filter/thingDefs</xpath>
+			<value>
+				<li>Corpse_LandShark</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/RecipeDef[defName="GrillFishCampfireBulk"]/ingredients/li[1]/filter</xpath>
+			<value>
+				<thingDefs>
+					<li>Corpse_LandShark</li>
+				</thingDefs>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
 		<xpath>Defs/ThingDef[defName="Honey"]/tradeTags</xpath>
-		<value>
-			<li>ExoticMisc</li>
-		</value>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="Honey"]/tradeTags</xpath>
+			<value>
+				<li>ExoticMisc</li>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="Honey"]</xpath>
+			<value>
+				<tradeTags>
+					<li>ExoticMisc</li>
+				</tradeTags>
+			</value>
+		</nomatch>
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">

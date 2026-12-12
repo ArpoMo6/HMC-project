@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- Reaper -->
-	<ThingDef ParentName="SK_MechanoidThingBase">
+	<ThingDef ParentName="BaseMechanoid">
 		<defName>Mech_Reaper_HMC</defName>
 		<label>Reaper</label>
 		<description>Reapers are fast, spindly, light-armored human-sized close-combat Mechanoids. They usually using their two articulated blades to make them deadly in melee combat. They don't use cover.</description>
@@ -113,7 +113,7 @@
 				<RegenValue>5</RegenValue>
 				<Repairable>false</Repairable>
 <!-- 				<RepairIngredients>
-					<TitaniumBar>2</TitaniumBar>
+					<Titanium>2</Titanium>
 					<CarbonAlloy>2</CarbonAlloy>
 				</RepairIngredients>
 				<RepairTime>300</RepairTime>
@@ -128,7 +128,7 @@
 			</li>
 		</comps>
 		<butcherProducts>
-			<TitaniumBar>3</TitaniumBar>
+			<Titanium>3</Titanium>
 			<DepletedUranium>4</DepletedUranium>
 			<CarbonAlloy>3</CarbonAlloy>
 		</butcherProducts>
@@ -140,7 +140,7 @@
 	</ThingDef>
 
 	<!-- Carpenter -->
-	<ThingDef ParentName="SK_MechanoidThingBase">
+	<ThingDef ParentName="BaseMechanoid">
 		<defName>Mech_Carpenter_HMC</defName>
 		<label>Carpenter</label>
 		<description>Heavy combat mechanoids that glide on dozens of tiny legs.</description>
@@ -202,7 +202,7 @@
 				<RegenValue>10</RegenValue>
 				<Repairable>false</Repairable>
 <!-- 				<RepairIngredients>
-					<TitaniumBar>2</TitaniumBar>
+					<Titanium>2</Titanium>
 					<CarbonAlloy>2</CarbonAlloy>
 				</RepairIngredients>
 				<RepairTime>300</RepairTime>
@@ -217,7 +217,7 @@
 			</li>
 		</comps>
 		<butcherProducts>
-			<TitaniumBar>4</TitaniumBar>
+			<Titanium>4</Titanium>
 			<DepletedUranium>5</DepletedUranium>
 			<CarbonAlloy>3</CarbonAlloy>
 		</butcherProducts>

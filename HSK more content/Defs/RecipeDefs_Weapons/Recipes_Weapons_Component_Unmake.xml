@@ -181,7 +181,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TitaniumBar>12</TitaniumBar>
+			<Titanium>12</Titanium>
 			<CupronickelAlloy>24</CupronickelAlloy>
 			<MagneticMaterial>3</MagneticMaterial>
 			<AdvMechanism>2</AdvMechanism>
@@ -214,7 +214,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TitaniumBar>24</TitaniumBar>
+			<Titanium>24</Titanium>
 			<CupronickelAlloy>12</CupronickelAlloy>
 			<BiosyntheticMaterial>4</BiosyntheticMaterial>
 			<Microchips>1</Microchips>
@@ -247,7 +247,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TitaniumBar>24</TitaniumBar>
+			<Titanium>24</Titanium>
 			<CupronickelAlloy>12</CupronickelAlloy>
 			<MagneticMaterial>6</MagneticMaterial>
 			<Microchips>1</Microchips>

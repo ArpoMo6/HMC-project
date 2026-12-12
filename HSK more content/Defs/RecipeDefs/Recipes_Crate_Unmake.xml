@@ -281,7 +281,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TitaniumBar>4</TitaniumBar>
+			<Titanium>4</Titanium>
 			<AdvMechanism>1</AdvMechanism>
 		</products>
 		<skillRequirements>

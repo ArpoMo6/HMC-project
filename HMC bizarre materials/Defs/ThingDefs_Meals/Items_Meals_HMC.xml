@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<!-- =========== NON-REALISTIC PRODUCTION HMC MOD =========== -->
@@ -11,7 +11,7 @@
 		</thingCategories>
 		<description>A potent liquor made of agave and feces. It has a picture of what looks like a naked and inebriated female cat person on the bottle. Once discovered by a certain Orassan, she quickly perfected the recipe and it became a very popular drink on Orassia and developed an even more storied reputation.</description>
 		<graphicData>
-			<texPath>Things/Item/Tequila</texPath>
+			<texPath>Things/Item/Drug/Alcohol/Tequila</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>

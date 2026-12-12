@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>Fungicine</defName>
 		<label>Fungicine</label>
 		<description>A kit of medieval-era medical equipment. It contains a healing fungies, tools for suturing and bone setting, diagnostic devices, and various pads and fluids.</description>

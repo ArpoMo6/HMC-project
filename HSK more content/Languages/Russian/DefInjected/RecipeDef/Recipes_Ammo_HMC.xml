@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 
 <LanguageData>
 
@@ -54,7 +54,7 @@
 
 	<MakeAmmo_556x45mmNATO_HE_HMC.label>сделать 5.56x45mm (HESH) картридж x80</MakeAmmo_556x45mmNATO_HE_HMC.label>
 	<MakeAmmo_556x45mmNATO_HE_HMC.description>Сделать 80 5.56x45mm (HESH) картриджей.</MakeAmmo_556x45mmNATO_HE_HMC.description>
-	<MakeAmmo_556x45mmNATO_HE_HMC.jobstring>Делает 5.56x45mm (HESH) картридж.</MakeAmmo_556x45mmNATO_HE_HMC.jobstring>
+	<MakeAmmo_556x45mmNATO_HE_HMC.jobString>Делает 5.56x45mm (HESH) картридж.</MakeAmmo_556x45mmNATO_HE_HMC.jobString>
 
 	<!-- ==================== 9x39mm Soviet ========================== -->
 
@@ -194,9 +194,9 @@
 
 	<!-- ==================== 15x65mm Diffusing Charged ========================== -->
 
-	<MakeAmmo_15x65mmCharged_Slug.label>Сделать 15x65 мм энерго-боеприпас (Slug) x60</MakeAmmo_15x65mmCharged_Slug.label>
-    <MakeAmmo_15x65mmCharged_Slug.description>Сделать 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmCharged_Slug.description>
-	<MakeAmmo_15x65mmCharged_Slug.jobString>Делает 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmCharged_Slug.jobString>
+	<MakeAmmo_15x65mmDiffusingCharged_Slug.label>Сделать 15x65 мм энерго-боеприпас (Slug) x60</MakeAmmo_15x65mmDiffusingCharged_Slug.label>
+    <MakeAmmo_15x65mmDiffusingCharged_Slug.description>Сделать 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmDiffusingCharged_Slug.description>
+	<MakeAmmo_15x65mmDiffusingCharged_Slug.jobString>Делает 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmDiffusingCharged_Slug.jobString>
 
 	<MakeAmmo_15x65mmCharged_Buck.label>Сделать 15x65 мм энерго-боеприпас (Buck) x60</MakeAmmo_15x65mmCharged_Buck.label>
     <MakeAmmo_15x65mmCharged_Buck.description>Сделать 15x65 мм энерго-боеприпас (Buck) x60.</MakeAmmo_15x65mmCharged_Buck.description>

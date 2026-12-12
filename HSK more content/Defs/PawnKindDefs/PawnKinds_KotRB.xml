@@ -69,7 +69,7 @@
 			</li>
 		</skills>
 		<apparelRequired>
-			<li>MedievalTimes_Shirt_Tunic</li>
+			<li>Apparel_MedievalTunic</li>
 		</apparelRequired>
 		<apparelTags>
 			<li>KotRBPlateArmour</li>
@@ -94,7 +94,7 @@
 					</countRange>
 				</li>
 				<li>
-					<thingDef>rum</thingDef>
+					<thingDef>Alcohol_Rum</thingDef>
 					<countRange>
 						<min>1</min>
 						<max>2</max>
@@ -133,7 +133,7 @@
 			</li>
 		</skills>
 		<apparelRequired>
-			<li>MedievalTimes_Shirt_Tunic</li>
+			<li>Apparel_MedievalTunic</li>
 		</apparelRequired>
 		<apparelTags>
 			<li>KotRBPlateArmour</li>
@@ -158,7 +158,7 @@
 					</countRange>
 				</li>
 				<li>
-					<thingDef>rum</thingDef>
+					<thingDef>Alcohol_Rum</thingDef>
 					<countRange>
 						<min>1</min>
 						<max>2</max>
@@ -189,7 +189,7 @@
 			<max>2800</max>
 		</apparelMoney>
 		<apparelRequired>
-			<li>MedievalTimes_Shirt_Tunic</li>
+			<li>Apparel_MedievalTunic</li>
 		</apparelRequired>
 		<apparelTags>
 			<li>KotRBPlateArmour</li>
@@ -245,7 +245,7 @@
 			<max>3400</max>
 		</apparelMoney>
 		<apparelRequired>
-			<li>MedievalTimes_Shirt_Tunic</li>
+			<li>Apparel_MedievalTunic</li>
 		</apparelRequired>
 		<apparelTags>
 			<li>KotRBPlateArmour</li>
@@ -271,7 +271,7 @@
 					</countRange>
 				</li>
 				<li>
-					<thingDef>rum</thingDef>
+					<thingDef>Alcohol_Rum</thingDef>
 					<countRange>
 						<min>1</min>
 						<max>2</max>
@@ -347,7 +347,7 @@
 					</countRange>
 				</li>
 				<li>
-					<thingDef>rum</thingDef>
+					<thingDef>Alcohol_Rum</thingDef>
 					<countRange>
 						<min>1</min>
 						<max>2</max>

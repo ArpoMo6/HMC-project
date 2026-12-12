@@ -3,7 +3,7 @@
 
 	<!-- ======================= Lion =============================== -->
 
-	<ThingDef ParentName="SK_AnimalThingBase">
+	<ThingDef ParentName="AnimalThingBase">
 		<defName>HMC_Lion</defName>
 		<label>lion</label>
 		<description>A king of the animal kingdom, a lion is a muscular, deep-chested cat with a short head and a prominent mane. Being the biggest of the cat species, lions are excellent combat animals despite their wildness.</description>
@@ -20,6 +20,7 @@
 			<ArmorRating_Sharp>1.0</ArmorRating_Sharp>
 			<ImmunityGainSpeed>1.2</ImmunityGainSpeed>
 			<InjuryHealingFactor>2</InjuryHealingFactor>
+			<Wildness>0.88</Wildness>
 		</statBases>
 		<tools>
 			<li Class="CombatExtended.ToolCE">
@@ -106,7 +107,6 @@
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
 			<leatherDef>Leather_Panthera</leatherDef>
 			<useMeatFrom>Elephant</useMeatFrom>
-			<wildness>0.88</wildness>
 			<nuzzleMtbHours>330</nuzzleMtbHours>
 			<trainability>Advanced</trainability>
 			<manhunterOnTameFailChance>0.45</manhunterOnTameFailChance>
@@ -147,7 +147,7 @@
 		</tradeTags>
 	</ThingDef>
 
-	<PawnKindDef ParentName="SK_AnimalKindBase">
+	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>HMC_Lion</defName>
 		<label>lion</label>
 		<labelPlural>lions</labelPlural>

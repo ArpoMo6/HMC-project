@@ -461,7 +461,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<ElectronicComponents>1</ElectronicComponents>
-			<TitaniumBar>5</TitaniumBar>
+			<Titanium>5</Titanium>
 			<Plasteel>5</Plasteel>
 		</products>
 		<skillRequirements>
@@ -499,7 +499,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<MagneticMaterial>1</MagneticMaterial>
-			<TitaniumBar>4</TitaniumBar>
+			<Titanium>4</Titanium>
 			<Plasteel>7</Plasteel>
 		</products>
 		<skillRequirements>
@@ -533,7 +533,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<BiosyntheticMaterial>1</BiosyntheticMaterial>
-			<TitaniumBar>4</TitaniumBar>
+			<Titanium>4</Titanium>
 			<Plasteel>7</Plasteel>
 		</products>
 		<skillRequirements>
@@ -568,7 +568,7 @@
 		<products>
 			<MagneticMaterial>1</MagneticMaterial>
 			<BiosyntheticMaterial>1</BiosyntheticMaterial>			
-			<TitaniumBar>4</TitaniumBar>
+			<Titanium>4</Titanium>
 			<Plasteel>7</Plasteel>
 		</products>
 		<skillRequirements>
@@ -600,7 +600,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<Hexcell>1</Hexcell>
-			<TitaniumBar>3</TitaniumBar>
+			<Titanium>3</Titanium>
 			<Plasteel>15</Plasteel>
 		</products>
 		<skillRequirements>
@@ -633,7 +633,7 @@
 		<products>
 			<Hexcell>1</Hexcell>
 			<MagneticMaterial>1</MagneticMaterial>
-			<TitaniumBar>8</TitaniumBar>
+			<Titanium>8</Titanium>
 			<Plasteel>17</Plasteel>
 		</products>
 		<skillRequirements>
