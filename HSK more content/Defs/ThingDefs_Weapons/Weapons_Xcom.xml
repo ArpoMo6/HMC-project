@@ -483,7 +483,7 @@
 			<AdvRifle_Component>1</AdvRifle_Component>
         </smeltProducts>
 		<recipeMaker>
-		  <researchPrerequisite>Components_D1</researchPrerequisite>
+		  <researchPrerequisite>Rifles_Magnetic_HMC</researchPrerequisite>
 		  <skillRequirements>
 			<Crafting>16</Crafting>
 		  </skillRequirements>

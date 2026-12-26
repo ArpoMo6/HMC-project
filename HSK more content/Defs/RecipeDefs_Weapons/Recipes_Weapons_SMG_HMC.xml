@@ -80,7 +80,7 @@
 		<recipeUsers>
 			<li>AdvWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Rifles_C2</researchPrerequisite>
+		<researchPrerequisite>Rifles_C4_HMC</researchPrerequisite>
 	</RecipeDef>
 
     <!-- SR-3 Vikhr -->
