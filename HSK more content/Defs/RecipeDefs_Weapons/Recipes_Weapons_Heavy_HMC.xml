@@ -614,7 +614,7 @@
 			<li>AdvToolBench</li>
 			<li>MechWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Components_D1</researchPrerequisite>
+		<researchPrerequisite>Rifles_Magnetic_HMC</researchPrerequisite>
 	</RecipeDef>
 
 </Defs>

@@ -77,4 +77,22 @@
 		</operations>
 	</Operation>
 	
+	<!-- По просьбам трудящихся -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Ignorance Is Bliss</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Normal</success>
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/FactionDef[defName="HMC_KotRB"]/techLevel</xpath>
+					<value>
+						<techLevel>Industrial</techLevel>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+	
 </Patch>

@@ -33,7 +33,7 @@
 	</Operation>
  -->
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Containers"]/defNames</xpath>
+		<xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_OutdoorStorage"]/defNames</xpath>
 		<value>
 			<li>HMC_OneStackChest</li>
 		</value>
