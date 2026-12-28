@@ -16,7 +16,7 @@
 		<costList>
 			<ComponentSpacer>4</ComponentSpacer>
 			<ComponentAdvanced>6</ComponentAdvanced>
-			<TitaniumBar>7</TitaniumBar>
+			<Titanium>7</Titanium>
 			<Leather_Human>40</Leather_Human>
 		</costList>
 		<statBases>
@@ -98,7 +98,7 @@
 		<costList>
 			<ComponentSpacer>2</ComponentSpacer>
 			<ComponentAdvanced>3</ComponentAdvanced>
-			<TitaniumBar>4</TitaniumBar>
+			<Titanium>4</Titanium>
 			<Leather_Human>10</Leather_Human>
 		</costList>
 		<statBases>
@@ -162,7 +162,7 @@
 		<label>High Tech Norbal Gauntlets</label>
 		<description>Improved version of the plated gauntlets using high-tech materials.</description>
 		<graphicData>
-			<texPath>Things/Apparel/MedievalTimes/Handwear_Armor/MedievalTimes_Gauntlets_Steel</texPath>
+			<texPath>Things/Apparel/Gloves/Gloves_Gauntlets</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>		
 		<stuffCategories>
@@ -171,7 +171,7 @@
 		<costStuffCount>25</costStuffCount>
 		<costList>
 			<ComponentSpacer>2</ComponentSpacer>
-			<TitaniumBar>3</TitaniumBar>
+			<Titanium>3</Titanium>
 			<Leather_Human>7</Leather_Human>
 		</costList>
 		<statBases>
@@ -233,7 +233,7 @@
 		<label>High Tech Norbal Boots</label>
 		<description>Improved version of the plated boots using high-tech materials.</description>
 		<graphicData>
-			<texPath>Things/Apparel/MedievalTimes/Footwear_Armor/MedievalTimes_Boots_Plated</texPath>
+			<texPath>Things/Apparel/Boots/PlatedBoots</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>		
 		<stuffCategories>
@@ -242,7 +242,7 @@
 		<costStuffCount>20</costStuffCount>
 		<costList>
 			<ComponentSpacer>1</ComponentSpacer>
-			<TitaniumBar>2</TitaniumBar>
+			<Titanium>2</Titanium>
 			<Leather_Human>5</Leather_Human>
 		</costList>
 		<statBases>
@@ -311,7 +311,7 @@
 		<costStuffCount>130</costStuffCount>
 		<costList>
 			<ComponentSpacer>10</ComponentSpacer>
-			<TitaniumBar>10</TitaniumBar>
+			<Titanium>10</Titanium>
 			<Leather_Human>55</Leather_Human>
 		</costList>
 		<statBases>
@@ -394,7 +394,7 @@
 		<costStuffCount>55</costStuffCount>
 		<costList>
 			<ComponentSpacer>4</ComponentSpacer>
-			<TitaniumBar>5</TitaniumBar>
+			<Titanium>5</Titanium>
 			<Leather_Human>15</Leather_Human>
 		</costList>
 		<statBases>

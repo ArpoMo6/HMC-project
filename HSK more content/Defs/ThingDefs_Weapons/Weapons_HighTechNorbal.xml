@@ -21,7 +21,7 @@
 		<costStuffCount>95</costStuffCount>
 		<costList>
 			<ComponentSpacer>7</ComponentSpacer>
-			<TitaniumBar>10</TitaniumBar>
+			<Titanium>10</Titanium>
 			<Leather_Human>15</Leather_Human>
 		</costList>
 		<statBases>
@@ -101,7 +101,7 @@
 		<costStuffCount>70</costStuffCount>
 		<costList>
 			<ComponentSpacer>6</ComponentSpacer>
-			<TitaniumBar>10</TitaniumBar>
+			<Titanium>10</Titanium>
 			<Leather_Human>15</Leather_Human>
 		</costList>
 		<statBases>
@@ -196,7 +196,7 @@
 		<costStuffCount>85</costStuffCount>
 		<costList>
 			<ComponentSpacer>7</ComponentSpacer>
-			<TitaniumBar>10</TitaniumBar>
+			<Titanium>10</Titanium>
 			<Leather_Human>15</Leather_Human>
 		</costList>
 		<statBases>
@@ -352,7 +352,7 @@
 		<costStuffCount>160</costStuffCount>
 		<costList>
 			<ComponentSpacer>12</ComponentSpacer>
-			<TitaniumBar>15</TitaniumBar>
+			<Titanium>15</Titanium>
 			<Leather_Human>25</Leather_Human>
 		</costList>
 		<statBases>
@@ -456,7 +456,7 @@
 		<costStuffCount>85</costStuffCount>
 		<costList>
 			<ComponentSpacer>8</ComponentSpacer>
-			<TitaniumBar>15</TitaniumBar>
+			<Titanium>15</Titanium>
 			<Leather_Human>20</Leather_Human>
 		</costList>
 		<statBases>

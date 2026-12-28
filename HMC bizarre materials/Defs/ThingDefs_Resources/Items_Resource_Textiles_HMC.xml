@@ -3,7 +3,7 @@
 
 	<!--=============== Fabric, leather, etc  ====================-->
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>RK_Tailteeth_Leather</defName>
 		<label>Tailteeth leather</label>
 		<description>The thick skin of the tailteeth gives it reliable protection against similar predators. It is covered with large, tightly fitted horny scales that have a nice matte green tint.</description>
@@ -51,7 +51,7 @@
 		</thingCategories>
 	</ThingDef>
 
-	<ThingDef ParentName="SK_ResourceBase">
+	<ThingDef ParentName="ResourceBase">
 		<defName>Opticweave</defName>
 		<label>Opticweave</label>
 		<description>It has unusual optical properties for textiles. It was used by ancient already perished civilizations to change the flight path of celestial and cosmic bodies. It can be used to improve some of the special properties of high-tech clothing. Doesn't burn.</description>

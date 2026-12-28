@@ -1,16 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 
 <LanguageData>
 
 	<!-- ==================== Simple ========================== -->
-
-	<MakeAmmo_SlingBall_Stone.label>Накрошить 50 камней для пращи из обломка</MakeAmmo_SlingBall_Stone.label>
-    <MakeAmmo_SlingBall_Stone.description>Накрошить 50 камней для пращи из обломка.</MakeAmmo_SlingBall_Stone.description>
-	<MakeAmmo_SlingBall_Stone.jobString>Крошит 50 камней для пращи из обломка.</MakeAmmo_SlingBall_Stone.jobString>
-
-	<MakeAmmo_SlingBall_Metallic.label>Сделать 50 металлических снарядов для пращи</MakeAmmo_SlingBall_Metallic.label>
-    <MakeAmmo_SlingBall_Metallic.description>Сделать 50 металлических снарядов для пращи.</MakeAmmo_SlingBall_Metallic.description>
-	<MakeAmmo_SlingBall_Metallic.jobString>Делает 50 металлических снарядов для пращи.</MakeAmmo_SlingBall_Metallic.jobString>
 
 	<MakeAmmo_Bolt_EMP.label>Сделать EMP-болт х50</MakeAmmo_Bolt_EMP.label>
     <MakeAmmo_Bolt_EMP.description>Сделать EMP-болт х50.</MakeAmmo_Bolt_EMP.description>
@@ -54,7 +46,7 @@
 
 	<MakeAmmo_556x45mmNATO_HE_HMC.label>сделать 5.56x45mm (HESH) картридж x80</MakeAmmo_556x45mmNATO_HE_HMC.label>
 	<MakeAmmo_556x45mmNATO_HE_HMC.description>Сделать 80 5.56x45mm (HESH) картриджей.</MakeAmmo_556x45mmNATO_HE_HMC.description>
-	<MakeAmmo_556x45mmNATO_HE_HMC.jobstring>Делает 5.56x45mm (HESH) картридж.</MakeAmmo_556x45mmNATO_HE_HMC.jobstring>
+	<MakeAmmo_556x45mmNATO_HE_HMC.jobString>Делает 5.56x45mm (HESH) картридж.</MakeAmmo_556x45mmNATO_HE_HMC.jobString>
 
 	<!-- ==================== 9x39mm Soviet ========================== -->
 
@@ -194,9 +186,9 @@
 
 	<!-- ==================== 15x65mm Diffusing Charged ========================== -->
 
-	<MakeAmmo_15x65mmCharged_Slug.label>Сделать 15x65 мм энерго-боеприпас (Slug) x60</MakeAmmo_15x65mmCharged_Slug.label>
-    <MakeAmmo_15x65mmCharged_Slug.description>Сделать 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmCharged_Slug.description>
-	<MakeAmmo_15x65mmCharged_Slug.jobString>Делает 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmCharged_Slug.jobString>
+	<MakeAmmo_15x65mmDiffusingCharged_Slug.label>Сделать 15x65 мм энерго-боеприпас (Slug) x60</MakeAmmo_15x65mmDiffusingCharged_Slug.label>
+    <MakeAmmo_15x65mmDiffusingCharged_Slug.description>Сделать 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmDiffusingCharged_Slug.description>
+	<MakeAmmo_15x65mmDiffusingCharged_Slug.jobString>Делает 15x65 мм энерго-боеприпас (Slug) x60.</MakeAmmo_15x65mmDiffusingCharged_Slug.jobString>
 
 	<MakeAmmo_15x65mmCharged_Buck.label>Сделать 15x65 мм энерго-боеприпас (Buck) x60</MakeAmmo_15x65mmCharged_Buck.label>
     <MakeAmmo_15x65mmCharged_Buck.description>Сделать 15x65 мм энерго-боеприпас (Buck) x60.</MakeAmmo_15x65mmCharged_Buck.description>

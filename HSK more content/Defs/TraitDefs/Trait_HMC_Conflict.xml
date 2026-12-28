@@ -26,7 +26,7 @@
 					<MoveSpeed>0.6</MoveSpeed>
 					<GeneralLaborSpeed>1.00</GeneralLaborSpeed>
 					<CleaningSpeed>1.00</CleaningSpeed>
-					<CollectingSpeed>1.00</CollectingSpeed>
+					<!-- <CollectingSpeed>1.00</CollectingSpeed> -->
 					<GermContainment>0.25</GermContainment>
 				</statOffsets>
 				<skillGains>
@@ -158,7 +158,8 @@
 				<description>{PAWN_nameDef} a lover of digging in trash and weeds in search of something useful or valuable.</description>
 				<statOffsets>
 					<ForagedNutritionPerDay>0.5</ForagedNutritionPerDay>
-					<CollectingSpeed>0.25</CollectingSpeed>
+					<GeneralLaborSpeed>0.25</GeneralLaborSpeed>
+					<!-- <CollectingSpeed>0.25</CollectingSpeed> -->
 					<MiningYield>0.08</MiningYield>
 					<PlantHarvestYield>0.1</PlantHarvestYield>
 					<DrugHarvestYield>0.1</DrugHarvestYield>
@@ -252,7 +253,7 @@
 		</requiredWorkTags>
 		<conflictingTraits>
 			<li>Tough</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 

@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<FactionDef ParentName="SK_PlayerFactionBase">
+	<FactionDef ParentName="PlayerFactionBase">
 		<defName>PlayerColony_NorbaliusMechanicus_HMC</defName>
 		<label>Norbalius mechanicus</label>
 		<description>A colony of recently-arrived off-worlders.</description>

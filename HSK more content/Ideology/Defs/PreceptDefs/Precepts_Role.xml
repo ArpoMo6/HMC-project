@@ -59,7 +59,7 @@
             <li>UpperHead</li>
           </bodyPartGroupsMatchAny>
           <requiredDefs>
-            <li>Apparello_Chefhat</li>
+            <li>Hat_Chef</li>
           </requiredDefs>
         </requirement>
       </li>

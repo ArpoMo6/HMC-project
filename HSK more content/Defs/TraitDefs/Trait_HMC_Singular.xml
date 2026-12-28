@@ -39,7 +39,7 @@
 			<li>ChaoticGenius</li>			
 			<li>SuperCCleaner</li>
 			<li>HMC_SeekerOfDeepSense</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -171,7 +171,7 @@
 			<li>Aptitude</li>
 			<li>Industriousness</li>
 			<li>Perfectionist</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -220,7 +220,7 @@
 			<li>Violent</li>
 		</requiredWorkTags>
 		<conflictingTraits>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -319,7 +319,7 @@
 			<li>Reaver</li>	
 			<li>Naive</li>
 			<li>SuperCCleaner</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -355,7 +355,7 @@
 		<conflictingTraits>
 			<li>SuperCCleaner</li>
 			<li>Morbid</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -395,7 +395,7 @@
 			<li>HMC_Architect</li>
 			<li>SuperCCleaner</li>
 			<li>HMC_impatient</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -418,7 +418,7 @@
 		<conflictingTraits>
 			<li>Pyrophobia</li>
 			<li>Pyromaniac</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -501,7 +501,7 @@
 			<li>HMC_Architect</li>
 			<li>Radiomechanician</li>
 			<li>HMC_SeekerOfDeepSense</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -517,6 +517,7 @@
 					<ConstructSuccessChance>0.1</ConstructSuccessChance>
 					<GeneralLaborSpeed>0.2</GeneralLaborSpeed>
 					<ResearchSpeed>0.2</ResearchSpeed>
+					<PilotingAbility>0.25</PilotingAbility>
 				</statOffsets>
 				<statFactors>
 					<MortarMissRadiusFactor>0.5</MortarMissRadiusFactor>
@@ -555,6 +556,7 @@
 				</statOffsets>
 				<statFactors>
 					<MortarMissRadiusFactor>1.5</MortarMissRadiusFactor>
+					<PilotingAbility>0</PilotingAbility>
 				</statFactors>
 				<skillGains>
 					<Shooting>-2</Shooting>
@@ -571,7 +573,7 @@
 		</conflictingTraits>
 	</TraitDef>
 
-	<TraitDef>
+<!-- 	<TraitDef>
 		<defName>HMC_Barin</defName>
 		<commonality>0</commonality>
 		<degreeDatas>
@@ -597,7 +599,7 @@
 					<GlobalLearningFactor>-0.50</GlobalLearningFactor>
 				</statOffsets>	
 				<socialFightChanceFactor>10</socialFightChanceFactor>
-<!-- 				<skillGains>
+				<skillGains>
 					<li><key>Shooting</key><value>-8</value></li>
 					<li><key>Melee</key><value>-8</value></li>
 					<li><key>Construction</key><value>-8</value></li>
@@ -609,7 +611,7 @@
 					<li><key>Artistic</key><value>1</value></li>
 					<li><key>Social</key><value>1</value></li>
 					<li><key>Intellectual</key><value>-21</value></li>
-				</skillGains> -->
+				</skillGains>
 				<allowedMeditationFocusTypes>
 					<li>Artistic</li>
 					<li>Dignified</li>
@@ -621,7 +623,7 @@
 			<li>Social</li>
 			<li>Artistic</li>
 		</requiredWorkTags>
-	</TraitDef>
+	</TraitDef> -->
 
 	<TraitDef>
 		<defName>HMC_jack_of_all_trades</defName>
@@ -638,18 +640,18 @@
 					<GlobalLearningFactor>0.1</GlobalLearningFactor>
 				</statFactors>
 				<skillGains>
-					<Shooting>7</Shooting>
-					<Melee>7</Melee>
-					<Construction>7</Construction>
-					<Mining>7</Mining>
-					<Cooking>7</Cooking>
-					<Plants>7</Plants>
-					<Animals>7</Animals>
-					<Crafting>7</Crafting>
-					<Artistic>7</Artistic>
-					<Medicine>7</Medicine>
-					<Social>7</Social>
-					<Intellectual>7</Intellectual>
+					<Shooting>5</Shooting>
+					<Melee>5</Melee>
+					<Construction>5</Construction>
+					<Mining>5</Mining>
+					<Cooking>5</Cooking>
+					<Plants>5</Plants>
+					<Animals>5</Animals>
+					<Crafting>5</Crafting>
+					<Artistic>5</Artistic>
+					<Medicine>5</Medicine>
+					<Social>5</Social>
+					<Intellectual>5</Intellectual>
 				</skillGains>
 				<allowedMeditationFocusTypes>
 					<li>Artistic</li>
@@ -693,7 +695,7 @@
 			<li>Inventor</li>
 			<li>DIY</li>
 			<li>HMC_IronFist</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 
@@ -722,9 +724,9 @@
 			<li>ManualDumb</li>
 			<li>Violent</li>
 		</requiredWorkTags>
-		<conflictingTraits>
+<!-- 		<conflictingTraits>
 			<li>HMC_pacifism</li>
-		</conflictingTraits>
+		</conflictingTraits> -->
 	</TraitDef>
 
 	<TraitDef>
@@ -750,7 +752,7 @@
 		</degreeDatas>
 	</TraitDef>
 
-	<TraitDef>
+<!-- 	<TraitDef>
 		<defName>HMC_pacifism</defName>
 		<commonality>0.05</commonality>
 		<degreeDatas>
@@ -795,7 +797,7 @@
 		  <li>Pyromaniac</li>
 		  <li>Bloodlust</li>
 		</conflictingTraits>
-	</TraitDef>
+	</TraitDef> -->
 
 	<TraitDef>
 		<defName>HMC_artillerist</defName>
@@ -819,7 +821,7 @@
 		</requiredWorkTags>
 		<conflictingTraits>
 			<li>HMC_3Dinsanity</li>
-			<li>HMC_pacifism</li>
+			<!-- <li>HMC_pacifism</li> -->
 		</conflictingTraits>
 	</TraitDef>
 

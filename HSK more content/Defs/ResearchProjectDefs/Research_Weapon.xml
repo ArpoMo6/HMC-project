@@ -60,6 +60,36 @@
 	</ResearchProjectDef>
 
 	<ResearchProjectDef ParentName="HitechMultiBase">
+		<defName>Rifles_C4_HMC</defName>
+		<label>Rifles IV</label>
+		<description>Advanced auto armament</description>
+		<baseCost>2000</baseCost>
+		<techLevel>Spacer</techLevel>
+		<prerequisites>
+			<li>Rifles_C3</li>
+		</prerequisites>
+		<researchViewX>17.00</researchViewX>
+		<researchViewY>31.00</researchViewY>
+		<tab>Weapon_SK</tab>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="HitechMultiBase">
+		<defName>Rifles_Magnetic_HMC</defName>
+		<label>Magnetic Armament</label>
+		<description>Advanced magnetic armament</description>
+		<baseCost>2300</baseCost>
+		<techLevel>Spacer</techLevel>
+		<prerequisites>
+			<li>Electronics_D1</li>
+			<li>Components_D1</li>
+			<li>Rifles_C4_HMC</li>
+		</prerequisites>
+		<researchViewX>19.00</researchViewX>
+		<researchViewY>27.00</researchViewY>
+		<tab>Weapon_SK</tab>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="HitechMultiBase">
 		<defName>MicroTurretsHiTech_HMC</defName>
 		<label>High tech micro turrets</label>
 		<description>high tech auto pew-pew</description>
@@ -100,12 +130,13 @@
 		<techLevel>Archotech</techLevel>
 		<prerequisites>
 			<li>Charge_weapons_E</li>
+			<li>Rifles_Magnetic_HMC</li>
 			<li>Droids_E1</li>
 			<li>Components_F1</li>
 			<li>Fortification_E1</li>
 		</prerequisites>
 		<researchViewX>26.00</researchViewX>
-		<researchViewY>33.00</researchViewY>
+		<researchViewY>37.00</researchViewY>
 		<tab>Weapon_SK</tab>
 	</ResearchProjectDef>
 

@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ScenarioDef>
+	<ScenarioDef ParentName="ScenarioBase">
 		<defName>NorbaliusMechanicus_HMC</defName>
 		<label>Legation</label>
 		<description>You were sent on a diplomatic mission to the ancient civilization of some android fanatics. The purpose of the mission was to settle various territorial and religious disputes in the west-east of our country, as well as to open an embassy in their capital. The mission was of extremely high value and the most powerful diplomatic weapon of the highest value in the cosmopolitan market was put into action - a spicy smoked two-leg leg of a thousand years in the best ginger smoothie. Victory will be ours!\n\nAt least we thought so ... No one would have thought that these tin cans would not like our delicacy of the highest grade! We tried to escape their wrath, but our ship was hit by their strange installation and we had to land on the nearest planet.\n\nRace by default: the greatest race in the history of rimworld.\n\nP.S. there are no good fighters of your, but you possess the secret knowledge of creating the simplest automatic defense.</description>
@@ -13,23 +13,10 @@
 			</playerFaction>
 			<parts>
 				<!-- Config pages -->
-<!-- 				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
 					<def>ConfigPage_ConfigureStartingPawns</def>
 					<pawnCount>2</pawnCount>
 					<pawnChoiceCount>4</pawnChoiceCount>
-				</li>
- -->
-				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
-				  <def>ConfigurePawnsKindDefs</def>
-				  <pawnChoiceCount>4</pawnChoiceCount>
-				  <leftBehindPawnKind>Norbalperson_HMC</leftBehindPawnKind>
-				  <kindCounts>
-					<li>
-					  <kindDef>Norbalperson_HMC</kindDef>
-					  <count>2</count>
-					  <requiredAtStart>true</requiredAtStart>
-					</li>
-				  </kindCounts>
 				</li>
 
 				<!-- Player starting stuff spawn method-->
@@ -80,13 +67,13 @@
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>DeployableTentBig</thingDef>
-					<stuff>Synthread</stuff>
+					<stuff>Cloth</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>HMC_Turret_MicroTurret</thingDef>
 					<count>2</count>
-					<stuff>TitaniumBar</stuff>
+					<stuff>Titanium</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
@@ -96,22 +83,22 @@
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>WeaponCraftingWorkTable</thingDef>
-					<stuff>TitaniumBar</stuff>
+					<stuff>Titanium</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>BiofuelRefinery</thingDef>
-					<stuff>NickelBar</stuff>
+					<stuff>Steel</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>TableElectronics</thingDef>
-					<stuff>CopperBar</stuff>
+					<stuff>Steel</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>Throne</thingDef>
-					<stuff>LeadBar</stuff>
+					<stuff>Steel</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
@@ -122,13 +109,13 @@
 					<def>StartingThing_Defined</def>
 					<thingDef>Apparel_ShieldBelt</thingDef>
 					<count>2</count>
-					<stuff>TitaniumBar</stuff>
+					<stuff>Titanium</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>MeleeWeapon_Monkeywrench</thingDef>
 					<count>2</count>
-					<stuff>TitaniumBar</stuff>
+					<stuff>Titanium</stuff>
 				</li>
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>

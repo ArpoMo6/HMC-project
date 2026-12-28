@@ -78,7 +78,7 @@
 		<xpath>Defs</xpath>
 		<value>
 			<RecipeDef ParentName="AmmoRecipeBase">
-				<defName>MakeAmmo_15x65mmCharged_Slug</defName>
+				<defName>MakeAmmo_15x65mmDiffusingCharged_Slug</defName>
 				<label>make 15x65mm charged slug cartridge x60</label>
 				<description>Craft 60 15x65mm charged slug cartridges.</description>
 				<jobString>Making 15x65mm charged slug cartridges.</jobString>

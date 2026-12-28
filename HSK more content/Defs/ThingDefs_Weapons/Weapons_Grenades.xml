@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
 	<!-- EdritThor -->
@@ -96,7 +96,7 @@
 		</comps>
 		<smeltable>true</smeltable>
 		<smeltProducts>
-			<TitaniumBar>4</TitaniumBar>
+			<Titanium>4</Titanium>
 			<Powder>2</Powder>
 			<ComponentSpacer>1</ComponentSpacer>
 		</smeltProducts>

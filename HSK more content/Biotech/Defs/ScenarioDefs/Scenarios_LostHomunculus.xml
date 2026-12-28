@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ScenarioDef>
+	<ScenarioDef ParentName="ScenarioBase">
 		<defName>HMC_LostHomunculus</defName>
 		<label>Lost Homunculusus</label>
 		<description>You woke up to the sound of walls and glass cracking. Something out of a test tube, you have emerged from the ruins of what was once a research complex to start a new life in the unknown.\n\nDefault Race: Human (Homunculus).\n\nHomunculus is a genetically bred mutant by some crazy and carousing hairy scientists. The purpose of breeding is unknown, the resulting specimen is extremely unstable genetically, but still has some potential for survival and even reproduction.\n\nNote: the starting set of resources is meager and scattered throughout the map; in return, homunculi have some useful abilities. Take care of them.</description>
@@ -66,7 +66,7 @@
 
 				<!-- Scatter some things near player start -->
 				<li Class="ScenPart_ScatterThingsNearPlayerStart">
-					<def>ScatterThingsAnywhere</def>
+					<def>ScatterThingsNearPlayerStart</def>
 					<visible>false</visible>
 					<thingDef>WoodLog</thingDef>
 					<count>320</count>
@@ -130,21 +130,21 @@
 					<count>60</count>
 				</li>
 				<li Class="ScenPart_ScatterThingsAnywhere">
-					<def>StartingThing_Defined</def>
-					<thingDef>TFJ_Tool_Woodcutting_Handaxe</thingDef>
-					<stuff>WoodLog</stuff>
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>Tool_Woodcutting_Handaxe</thingDef>
+					<stuff>Steel</stuff>
 					<count>2</count>
 				</li>
 				<li Class="ScenPart_ScatterThingsAnywhere">
-					<def>StartingThing_Defined</def>
-					<thingDef>TFJ_Tool_Building_Hammer</thingDef>
-					<stuff>WoodLog</stuff>
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>Tool_Building_Hammer</thingDef>
+					<stuff>Steel</stuff>
 					<count>2</count>
 				</li>
 				<li Class="ScenPart_ScatterThingsAnywhere">
-					<def>StartingThing_Defined</def>
-					<thingDef>TFJ_Tool_Mining_Pickaxe</thingDef>
-					<stuff>WoodLog</stuff>
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>Tool_Mining_Pickaxe</thingDef>
+					<stuff>Steel</stuff>
 					<count>2</count>
 				</li>
 			</parts>

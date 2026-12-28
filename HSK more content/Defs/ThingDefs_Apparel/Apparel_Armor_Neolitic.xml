@@ -2,7 +2,7 @@
 
 <Defs>
 
-	<ThingDef ParentName="ApparelNeoliticBase">
+	<ThingDef ParentName="ApparelNeolithicBase">
 		<defName>HMC_Apparel_Tribal_LA</defName>
 		<label>Leather Armor</label>
 		<description>Flexible, medium-thickness leather armor made from squares of animal hide. Meant to be worn under a pelt cloak or parka, offers suitable protection for light combat without restricting movement.</description>

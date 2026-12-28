@@ -46,7 +46,7 @@
 			<max>47600</max>
 		</apparelMoney>
 		<apparelRequired>
-			<li>Norballo_Shirt</li>
+			<li>Apparel_MundaneShirt</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1.0</apparelAllowHeadgearChance>
 		<skills>
@@ -102,7 +102,7 @@
 			</li>
 		</skills>
 		<apparelRequired>
-			<li>Norballo_Shirt</li>
+			<li>Apparel_MundaneShirt</li>
 		</apparelRequired>
 		<apparelTags>
 			<li>HMCNorbal</li>
@@ -148,7 +148,7 @@
 			<max>47600</max>
 		</apparelMoney>
 		<apparelRequired>
-			<li>Norballo_Shirt</li>
+			<li>Apparel_MundaneShirt</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1.0</apparelAllowHeadgearChance>
 		<skills>
@@ -220,7 +220,7 @@
 			<max>47600</max>
 		</apparelMoney>
 		<apparelRequired>
-			<li>Norballo_Shirt</li>
+			<li>Apparel_MundaneShirt</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1.0</apparelAllowHeadgearChance>
 		<skills>
@@ -267,7 +267,7 @@
 			<max>57000</max>
 		</apparelMoney>
 		<apparelRequired>
-			<li>Norballo_Shirt</li>
+			<li>Apparel_MundaneShirt</li>
 		</apparelRequired>
 		<apparelAllowHeadgearChance>1.0</apparelAllowHeadgearChance>
 		<skills>
