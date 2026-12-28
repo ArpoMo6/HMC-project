@@ -32,7 +32,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Plasteel>8</Plasteel>
+			<Steel>8</Steel>
 			<ComponentIndustrial>3</ComponentIndustrial>
 			<Mechanism>1</Mechanism>
 		</products>
@@ -71,7 +71,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Plasteel>20</Plasteel>
+			<Steel>20</Steel>
 			<ComponentIndustrial>10</ComponentIndustrial>
 			<Mechanism>2</Mechanism>
 			<CopperBar>10</CopperBar>
@@ -106,7 +106,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Plasteel>25</Plasteel>
+			<Steel>25</Steel>
 			<ComponentIndustrial>12</ComponentIndustrial>
 			<Mechanism>4</Mechanism>
 			<CopperBar>12</CopperBar>
@@ -146,7 +146,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Plasteel>60</Plasteel>
+			<Steel>60</Steel>
 			<ComponentIndustrial>20</ComponentIndustrial>
 			<Mechanism>8</Mechanism>
 			<CopperBar>20</CopperBar>
@@ -181,7 +181,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Titanium>12</Titanium>
+			<Plasteel>12</Plasteel>
 			<CupronickelAlloy>24</CupronickelAlloy>
 			<MagneticMaterial>3</MagneticMaterial>
 			<AdvMechanism>2</AdvMechanism>
@@ -214,7 +214,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Titanium>24</Titanium>
+			<Plasteel>24</Plasteel>
 			<CupronickelAlloy>12</CupronickelAlloy>
 			<BiosyntheticMaterial>4</BiosyntheticMaterial>
 			<Microchips>1</Microchips>
@@ -247,7 +247,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Titanium>24</Titanium>
+			<Plasteel>24</Plasteel>
 			<CupronickelAlloy>12</CupronickelAlloy>
 			<MagneticMaterial>6</MagneticMaterial>
 			<Microchips>1</Microchips>
