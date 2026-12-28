@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ThingDef ParentName="LWM_DeepStorage">
+	<ThingDef ParentName="AdaptiveStorageMinifiableBase">
 		<defName>HMC_OneStackChest</defName>
 		<label>one stack chest</label>
 		<description>A very durable one stack chest. One chest to rule them all.</description>
@@ -36,6 +36,7 @@
 		<size>(1,1)</size>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<building>
+			<maxItemsInCell>1</maxItemsInCell>
 			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
 			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
 			<fixedStorageSettings>
@@ -52,13 +53,6 @@
 			</fixedStorageSettings>
 		</building>
 		<comps>
-			<li Class="LWM.DeepStorage.Properties">
-				<maxNumberStacks>1</maxNumberStacks>
-				<minTimeStoringTakes>40</minTimeStoringTakes>
-				<additionalTimeEachStack>15</additionalTimeEachStack>
-				<showContents>true</showContents>
-				<overlayType>SumOfItemsPerCell</overlayType>
-			</li>
 			<li Class="SK.CompProperties_ContainerBase">
 			</li>
 		</comps>

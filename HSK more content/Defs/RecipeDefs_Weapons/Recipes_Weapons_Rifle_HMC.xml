@@ -15,7 +15,7 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>AdvRifle_Component</li>
+						<li>Rifle_Component</li>
 					</thingDefs>
 				</filter>
 				<count>1</count>
@@ -66,7 +66,7 @@
 		</products>
 		<fixedIngredientFilter>
 			<thingDefs>
-				<li>AdvRifle_Component</li>
+				<li>Rifle_Component</li>
 				<li>Weapon_Parts</li>
 				<li>ComponentIndustrial</li>
 				<li>Plastic</li>
@@ -162,7 +162,7 @@
 		<recipeUsers>
 			<li>AdvWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Rifles_C3</researchPrerequisite>
+		<researchPrerequisite>Rifles_C4_HMC</researchPrerequisite>
 	</RecipeDef>
 
     <!-- AK74M -->
@@ -179,7 +179,7 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>AdvRifle_Component</li>
+						<li>Rifle_Component</li>
 					</thingDefs>
 				</filter>
 				<count>1</count>
@@ -230,7 +230,7 @@
 		</products>
 		<fixedIngredientFilter>
 			<thingDefs>
-				<li>AdvRifle_Component</li>
+				<li>Rifle_Component</li>
 				<li>Weapon_Parts</li>
 				<li>ComponentIndustrial</li>
 				<li>Plastic</li>
@@ -261,7 +261,7 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>AdvRifle_Component</li>
+						<li>Rifle_Component</li>
 					</thingDefs>
 				</filter>
 				<count>1</count>
@@ -312,7 +312,7 @@
 		</products>
 		<fixedIngredientFilter>
 			<thingDefs>
-				<li>AdvRifle_Component</li>
+				<li>Rifle_Component</li>
 				<li>Weapon_Parts</li>
 				<li>ComponentIndustrial</li>
 				<li>Plastic</li>
@@ -408,7 +408,7 @@
 		<recipeUsers>
 			<li>AdvWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Rifles_C3</researchPrerequisite>
+		<researchPrerequisite>Rifles_C4_HMC</researchPrerequisite>
 	</RecipeDef>
 
     <!-- AK-312 -->
@@ -425,7 +425,7 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>AdvRifle_Component</li>
+						<li>Rifle_Component</li>
 					</thingDefs>
 				</filter>
 				<count>1</count>
@@ -476,7 +476,7 @@
 		</products>
 		<fixedIngredientFilter>
 			<thingDefs>
-				<li>AdvRifle_Component</li>
+				<li>Rifle_Component</li>
 				<li>Weapon_Parts</li>
 				<li>ComponentIndustrial</li>
 				<li>Plastic</li>
@@ -501,7 +501,7 @@
 		<jobString>Building G11 Rifle.</jobString>
 		<workAmount>17400</workAmount>
 		<skillRequirements>
-			<Crafting>11</Crafting>
+			<Crafting>12</Crafting>
 		</skillRequirements>
 		<ingredients>
 			<li>
@@ -563,7 +563,7 @@
 		<recipeUsers>
 			<li>AdvWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Rifles_C3</researchPrerequisite>
+		<researchPrerequisite>Rifles_C4_HMC</researchPrerequisite>
 	</RecipeDef>
 
     <!-- L85A2-303 -->
@@ -580,7 +580,7 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>AdvRifle_Component</li>
+						<li>Rifle_Component</li>
 					</thingDefs>
 				</filter>
 				<count>1</count>
@@ -631,7 +631,7 @@
 		</products>
 		<fixedIngredientFilter>
 			<thingDefs>
-				<li>AdvRifle_Component</li>
+				<li>Rifle_Component</li>
 				<li>Weapon_Parts</li>
 				<li>ComponentIndustrial</li>
 				<li>Plastic</li>
@@ -662,7 +662,7 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>AdvRifle_Component</li>
+						<li>Rifle_Component</li>
 					</thingDefs>
 				</filter>
 				<count>1</count>
@@ -713,7 +713,7 @@
 		</products>
 		<fixedIngredientFilter>
 			<thingDefs>
-				<li>AdvRifle_Component</li>
+				<li>Rifle_Component</li>
 				<li>Weapon_Parts</li>
 				<li>ComponentIndustrial</li>
 				<li>Plastic</li>
@@ -973,7 +973,7 @@
 		<recipeUsers>
 			<li>AdvWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Rifles_C3</researchPrerequisite>
+		<researchPrerequisite>Rifles_C4_HMC</researchPrerequisite>
 	</RecipeDef>
 
     <!-- Ash-12 -->
@@ -1055,7 +1055,7 @@
 		<recipeUsers>
 			<li>AdvWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Rifles_C3</researchPrerequisite>
+		<researchPrerequisite>Rifles_C4_HMC</researchPrerequisite>
 	</RecipeDef>
 
 	<RecipeDef ParentName="RangedWeaponRecipeBase">
@@ -1216,7 +1216,7 @@
 			<li>AdvToolBench</li>
 			<li>MechWeaponCraftingWorkTable</li>
 		</recipeUsers>
-		<researchPrerequisite>Components_D1</researchPrerequisite>
+		<researchPrerequisite>Rifles_Magnetic_HMC</researchPrerequisite>
 	</RecipeDef>
 
 </Defs>

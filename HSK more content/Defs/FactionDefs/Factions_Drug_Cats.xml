@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<FactionDef ParentName="SK_HumanFactionBase">
+	<FactionDef ParentName="FactionBase">
 		<defName>DrugCatsHMC</defName>
 		<label>Cats-Drugs</label>
 		<description>This glorious people came to us from the distant depths of outer drug-space with clearly good intentions to do evil and bring injustice!</description>

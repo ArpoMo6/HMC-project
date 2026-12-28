@@ -1,8 +1,8 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- ========================== Rodentlike ============================ -->
 
-	<ThingDef ParentName="SK_AnimalThingBase">
+	<ThingDef ParentName="AnimalThingBase">
 		<defName>HMC_beaver</defName>
 		<label>beaver</label>
 		<devNote>bobr-1</devNote>
@@ -17,6 +17,7 @@
 			<MeleeCritChance>0</MeleeCritChance>
 			<FilthRate>8</FilthRate>
 			<ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+			<Wildness>0.64</Wildness>
 		</statBases>
 		<tools>
 			<li Class="CombatExtended.ToolCE">
@@ -74,7 +75,6 @@
 			<useMeatFrom>Elephant</useMeatFrom>
 			<leatherDef>Leather_Light</leatherDef>
 			<foodType>DendrovoreAnimal, VegetarianRoughAnimal</foodType>
-			<wildness>0.64</wildness>
 			<trainability>Advanced</trainability>
 			<gestationPeriodDays>8.5</gestationPeriodDays>
 			<manhunterOnTameFailChance>0.10</manhunterOnTameFailChance>
@@ -148,7 +148,7 @@
 		</modExtensions>
 	</ThingDef>
 
-	<PawnKindDef ParentName="SK_AnimalKindBase">
+	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>HMC_beaver</defName>
 		<label>beaver</label>
 		<race>HMC_beaver</race>

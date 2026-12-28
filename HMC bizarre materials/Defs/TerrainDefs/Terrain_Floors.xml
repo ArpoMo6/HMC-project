@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
 	<ArchitectSense.DesignationSubCategoryDef>
@@ -13,7 +13,7 @@
 			<li>GammaPolyTile</li>
 			<li>KartoniumTile</li>
 		</defNames>
-		<designationCategory>OutsideFloors</designationCategory>
+		<designationCategory>Floors</designationCategory>
 		<debug>false</debug>
 	</ArchitectSense.DesignationSubCategoryDef>
 

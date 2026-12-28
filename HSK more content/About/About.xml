@@ -1,14 +1,14 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
 	<name>HSK more content</name>
 	<author>arpomo6</author>
 	<supportedVersions>
-		<li>1.5</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<packageId>arpomo6.hmc.project</packageId>
 	<description>
 (ENG)
-Version 0.54.
+Version 0.55.2.
 this mod do:
 - add new weapons and ammo (EMP-ammo included too!);
 - add a new traits (some of them may be dangerous!);
@@ -21,7 +21,7 @@ It is strongly not recommended for particularly nervous or impressionable person
 Some weapon, ammo and armour textures was taken from other mods (Gun Nut, Project Itzal, [SY4] Vanilla-Friendly Weapon Pack, dianne's defaults - Weapons, Combat Extended Guns Retextured, Eccentric Tech - Foxy's Armory, Girls' frontline Weapon Pack, EVA Core, Not Only just a cannon, Vanilla XCOM Laser Weapons, ADE Advanced Turrets, AFU Cosmetic Gene Expanded, Horns and Ears and Things, DA Cosmetic Genes, Vanilla Animals Expanded, Cybernetic Warfare and Special Weapons, Wons hair and other old mods whose names I don't remember anymore unfortunately) and belong to their creators, some was taken from other games, some was made by me.
 
 (RUS)
-Версия 0.54.
+Версия 0.55.2.
 Этот мод:
 - добавляет новое оружие и боеприпасы (ЭМИ-боеприпасы в том числе!);
 - добавляет новые черты характера (некоторые из них могут быть опасны!);
@@ -35,6 +35,11 @@ P.S. Данная модификация может вызвать жжение 
 	</description>
 	<url>https://boosty.to/arpomo6</url>
 	<modDependencies>
+		<li>
+			<packageId>haplo.miscellaneous.beesnhoney</packageId>
+			<displayName>Misc. Bees'n'Honey</displayName>
+			<downloadUrl>https://github.com/HardcoreSK/Hardcore-SK/tree/alpha</downloadUrl>
+		</li>
 	</modDependencies>
 	<loadBefore>
 		<li>experimental.optimizations</li>
@@ -44,7 +49,7 @@ P.S. Данная модификация может вызвать жжение 
 		<li>Taranchuk.PerformanceOptimizer</li>
 		<li>notooshabby.rocketman</li>
 		<li>Krkr.RocketMan</li>
-		<li>hmc.w.a.mr</li>
+		<li>hsk.module.mods</li>
 	</loadBefore>
 	<loadAfter>
 		<li>brrainz.harmony</li>
@@ -59,6 +64,7 @@ P.S. Данная модификация может вызвать жжение 
 		<li>chjees.androids</li>
 		<li>multilangcolorfultraits.pirateby</li>
 		<li>telardo.BetterGeneGraphicsFramework</li>
+		<li>haplo.miscellaneous.beesnhoney</li>
 		<li>HSK.WatcherContent</li>	<!-- some patches breaks iguf implants -->
 		<li>HSK.Watcher.content.Fallout2</li>	<!-- just to be safe. Peka -->
 	</loadAfter>

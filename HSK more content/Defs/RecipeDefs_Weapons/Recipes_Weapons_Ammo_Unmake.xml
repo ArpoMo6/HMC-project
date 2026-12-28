@@ -151,7 +151,7 @@
 		<products>
 			<Powder>2</Powder>
 			<Plastic>3</Plastic>
-			<Plasteel>4</Plasteel>
+			<Steel>4</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>7</Crafting>
@@ -193,7 +193,7 @@
 			<Powder>2</Powder>
 			<CopperBar>1</CopperBar>
 			<LeadBar>2</LeadBar>
-			<Plasteel>3</Plasteel>
+			<Steel>3</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>5</Crafting>
@@ -237,7 +237,7 @@
 			<Powder>3</Powder>
 			<CopperBar>3</CopperBar>
 			<LeadBar>4</LeadBar>
-			<Plasteel>7</Plasteel>
+			<Steel>7</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>7</Crafting>
@@ -275,7 +275,7 @@
 			<Powder>1</Powder>
 			<CopperBar>1</CopperBar>
 			<LeadBar>1</LeadBar>
-			<Plasteel>2</Plasteel>
+			<Steel>2</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>4</Crafting>
@@ -309,7 +309,7 @@
 			<Powder>3</Powder>
 			<CopperBar>4</CopperBar>
 			<LeadBar>6</LeadBar>
-			<Plasteel>9</Plasteel>
+			<Steel>9</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>6</Crafting>
@@ -355,7 +355,7 @@
 			<Powder>4</Powder>
 			<CopperBar>4</CopperBar>
 			<LeadBar>4</LeadBar>
-			<Plasteel>8</Plasteel>
+			<Steel>8</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>8</Crafting>
@@ -429,7 +429,7 @@
 		<products>
 			<Powder>3</Powder>
 			<ComponentIndustrial>1</ComponentIndustrial>
-			<Plasteel>15</Plasteel>
+			<Steel>15</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>9</Crafting>
@@ -461,8 +461,8 @@
 		</fixedIngredientFilter>
 		<products>
 			<ElectronicComponents>1</ElectronicComponents>
-			<TitaniumBar>5</TitaniumBar>
 			<Plasteel>5</Plasteel>
+			<Steel>5</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>9</Crafting>
@@ -499,8 +499,8 @@
 		</fixedIngredientFilter>
 		<products>
 			<MagneticMaterial>1</MagneticMaterial>
-			<TitaniumBar>4</TitaniumBar>
-			<Plasteel>7</Plasteel>
+			<Plasteel>4</Plasteel>
+			<Steel>7</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>10</Crafting>
@@ -533,8 +533,8 @@
 		</fixedIngredientFilter>
 		<products>
 			<BiosyntheticMaterial>1</BiosyntheticMaterial>
-			<TitaniumBar>4</TitaniumBar>
-			<Plasteel>7</Plasteel>
+			<Plasteel>4</Plasteel>
+			<Steel>7</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>10</Crafting>
@@ -568,8 +568,8 @@
 		<products>
 			<MagneticMaterial>1</MagneticMaterial>
 			<BiosyntheticMaterial>1</BiosyntheticMaterial>			
-			<TitaniumBar>4</TitaniumBar>
-			<Plasteel>7</Plasteel>
+			<Plasteel>4</Plasteel>
+			<Steel>7</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>11</Crafting>
@@ -600,8 +600,8 @@
 		</fixedIngredientFilter>
 		<products>
 			<Hexcell>1</Hexcell>
-			<TitaniumBar>3</TitaniumBar>
-			<Plasteel>15</Plasteel>
+			<Plasteel>3</Plasteel>
+			<Steel>15</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>12</Crafting>
@@ -633,8 +633,8 @@
 		<products>
 			<Hexcell>1</Hexcell>
 			<MagneticMaterial>1</MagneticMaterial>
-			<TitaniumBar>8</TitaniumBar>
-			<Plasteel>17</Plasteel>
+			<Plasteel>8</Plasteel>
+			<Steel>17</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>13</Crafting>
@@ -665,7 +665,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<Powder>6</Powder>
-			<Plasteel>24</Plasteel>
+			<Steel>24</Steel>
 		</products>
 		<skillRequirements>
 			<Crafting>11</Crafting>
@@ -709,7 +709,7 @@
 			<Powder>10</Powder>
 			<CopperBar>8</CopperBar>
 			<LeadBar>8</LeadBar>
-			<Plasteel>24</Plasteel>
+			<Steel>24</Steel>
 			<ElectronicComponents>1</ElectronicComponents>
 		</products>
 		<skillRequirements>
@@ -756,7 +756,7 @@
 			<Powder>4</Powder>
 			<CopperBar>5</CopperBar>
 			<LeadBar>8</LeadBar>
-			<Plasteel>13</Plasteel>
+			<Steel>13</Steel>
 			<ComponentIndustrial>1</ComponentIndustrial>
 		</products>
 		<skillRequirements>
@@ -790,7 +790,7 @@
 			<Chemfuel>16</Chemfuel>
 			<CopperBar>4</CopperBar>
 			<LeadBar>7</LeadBar>
-			<Plasteel>20</Plasteel>
+			<Steel>20</Steel>
 			<Electronics>1</Electronics>
 		</products>
 		<skillRequirements>

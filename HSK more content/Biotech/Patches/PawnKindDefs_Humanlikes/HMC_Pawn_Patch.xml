@@ -7,7 +7,7 @@
 				<xpath>Defs</xpath>
 				<value>
 					<!-- Colonist dirtmole -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_DirtmoleColonist</defName>
 						<label>colonist dirtmole</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -28,7 +28,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist genie -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_GenieColonist</defName>
 						<label>colonist genie</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -49,7 +49,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist hussar -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_HussarColonist</defName>
 						<label>colonist hussar</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -70,7 +70,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist sanguophage -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_SanguophageColonist</defName>
 						<label>colonist sanguophage</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -91,7 +91,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist neanderthal -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_NeanderthalColonist</defName>
 						<label>colonist neanderthal</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -112,7 +112,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist pigskin -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_PigskinColonist</defName>
 						<label>colonist pigskin</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -133,7 +133,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist impid -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_ImpidColonist</defName>
 						<label>colonist impid</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -154,7 +154,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist waster -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_WasterColonist</defName>
 						<label>colonist waster</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -175,7 +175,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist yttakin -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_YttakinColonist</defName>
 						<label>colonist yttakin</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -196,7 +196,7 @@
 					</PawnKindDef>
 					
 					<!-- Colonist highmate -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_HighmateColonist</defName>
 						<label>colonist highmate</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -217,7 +217,7 @@
 					</PawnKindDef>
 										
 					<!-- Colonist teljor -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_TeljorColonist</defName>
 						<label>colonist teljor</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>
@@ -238,7 +238,7 @@
 					</PawnKindDef>
 										
 					<!-- Colonist lizardoggo -->
-					<PawnKindDef ParentName="SK_BasePlayerPawnKind">
+					<PawnKindDef ParentName="BasePlayerPawnKind">
 						<defName>HMC_LizardoggoColonist</defName>
 						<label>colonist lizardoggo</label>
 						<defaultFactionType>PlayerColony</defaultFactionType>

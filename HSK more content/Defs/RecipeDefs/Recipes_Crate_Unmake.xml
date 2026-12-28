@@ -81,7 +81,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<Weapon_Parts>6</Weapon_Parts>
-			<Plasteel>30</Plasteel>
+			<Steel>30</Steel>
 			<AluminiumBar>5</AluminiumBar>
 			<Wire>5</Wire>
 			<ComponentIndustrial>5</ComponentIndustrial>
@@ -124,7 +124,7 @@
 		<products>
 			<Weapon_Parts>12</Weapon_Parts>
 			<Rubber>15</Rubber>
-			<Plasteel>60</Plasteel>
+			<Steel>60</Steel>
 			<AluminiumBar>10</AluminiumBar>
 			<Wire>10</Wire>
 			<ComponentIndustrial>10</ComponentIndustrial>
@@ -163,7 +163,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<Weapon_Parts>8</Weapon_Parts>
-			<Plasteel>50</Plasteel>
+			<Steel>50</Steel>
 			<AluminiumBar>10</AluminiumBar>
 			<Wire>10</Wire>
 			<ComponentIndustrial>10</ComponentIndustrial>
@@ -207,7 +207,7 @@
 		<products>
 			<Weapon_Parts>12</Weapon_Parts>
 			<Rubber>15</Rubber>
-			<Plasteel>80</Plasteel>
+			<Steel>80</Steel>
 			<AluminiumBar>20</AluminiumBar>
 			<Wire>20</Wire>
 			<ComponentIndustrial>15</ComponentIndustrial>
@@ -246,7 +246,7 @@
 		</fixedIngredientFilter>
 		<products>
 			<Weapon_Parts>2</Weapon_Parts>
-			<Plasteel>10</Plasteel>
+			<Steel>10</Steel>
 			<CopperBar>10</CopperBar>
 			<ElectronicComponents>2</ElectronicComponents>
 		</products>
@@ -281,7 +281,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TitaniumBar>4</TitaniumBar>
+			<Plasteel>4</Plasteel>
 			<AdvMechanism>1</AdvMechanism>
 		</products>
 		<skillRequirements>

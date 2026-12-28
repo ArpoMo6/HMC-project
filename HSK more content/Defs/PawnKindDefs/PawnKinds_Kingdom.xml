@@ -25,11 +25,11 @@
 			<li>MedievalKnightly</li>
 		</apparelTags>
 		<apparelRequired>
-			<li>MedievalTimes_Shirt_Tunic</li>
+			<li>Apparel_MedievalTunic</li>
 			<li>Apparel_PlateArmor</li>
 			<li>HMC_CE_Helmet_Bascinet</li>
-			<li>MedievalTimes_Gauntlets</li>
-			<li>MedievalTimes_Boots_Steel_Plated</li>
+			<li>Gloves_Gauntlets</li>
+			<li>Boots_Plated</li>
 		</apparelRequired>
 		<weaponMoney>
 			<min>350</min>
@@ -49,7 +49,7 @@
 					</countRange>
 				</li>
 				<li>
-					<thingDef>vodka</thingDef>
+					<thingDef>Alcohol_Vodka</thingDef>
 					<countRange>
 						<min>1</min>
 						<max>3</max>

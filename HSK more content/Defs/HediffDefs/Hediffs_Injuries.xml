@@ -1,10 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
 
-	<HediffDef ParentName="GunshotBaseHMC">
+	<HediffDef ParentName="InjuryBase">
 		<defName>GunshotHP_HMC</defName>
+		<label>gunshot</label>
+		<labelNoun>a gunshot wound</labelNoun>
+		<description>A gunshot wound.</description>
+		<comps>
+			<li Class="HediffCompProperties_TendDuration">
+				<labelTendedWell>bandaged</labelTendedWell>
+				<labelTendedWellInner>sutured</labelTendedWellInner>
+				<labelSolidTendedWell>set</labelSolidTendedWell>
+			</li>
+			<li Class="CombatExtended.HediffCompProperties_InfecterCE">
+				<infectionChancePerHourUntended>0.03</infectionChancePerHourUntended>
+			</li>
+			<li Class="HediffCompProperties_GetsPermanent">
+				<permanentLabel>old gunshot</permanentLabel>
+				<instantlyPermanentLabel>permanent gunshot injury</instantlyPermanentLabel>
+			</li>
+		</comps>
 		<injuryProps>
-		  <painPerSeverity>0.043</painPerSeverity>
+			<painPerSeverity>0.043</painPerSeverity>
+			<averagePainPerSeverityPermanent>0.00625</averagePainPerSeverityPermanent>
+			<bleedRate>0.06</bleedRate>
+			<canMerge>false</canMerge>
+			<destroyedLabel>Shot off</destroyedLabel>
+			<destroyedOutLabel>Shot out</destroyedOutLabel>
 		</injuryProps>
 	</HediffDef>
 

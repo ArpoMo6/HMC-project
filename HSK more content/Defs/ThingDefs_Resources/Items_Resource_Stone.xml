@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ThingDef ParentName="SK_StoneBlocksBase">
+	<ThingDef ParentName="StoneBlocksBase">
 		<defName>HMC_BlocksConcrete</defName>
 		<label>concrete blocks</label>
 		<description>Blocks of solid concrete. A dull-looking rock that chips easily.</description>
@@ -33,7 +33,7 @@
 		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
 	</ThingDef>
 
-	<RecipeDef ParentName="SK_MakeStoneBlocksBase">
+	<RecipeDef ParentName="MakeStoneBlocksBase">
 		<defName>HMC_Make_StoneBlocksConcrete</defName>
 		<label>Make Concrete Blocks</label>
 		<description>Make concrete into usable blocks.</description>

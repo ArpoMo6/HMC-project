@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
 	<ThingDef ParentName="SK_InsectThingBase">
@@ -19,6 +19,7 @@
 			<SmokeSensitivity>0.4</SmokeSensitivity>
 			<ImmunityGainSpeed>5</ImmunityGainSpeed>
 			<PainShockThreshold>0.9</PainShockThreshold>
+			<Wildness>0.9</Wildness>
 		</statBases>
 		<tools>
 			<li Class="CombatExtended.ToolCE">
@@ -73,7 +74,6 @@
 			<baseHealthScale>5.1</baseHealthScale>
 			<gestationPeriodDays>10</gestationPeriodDays>
 			<useMeatFrom>Megaspider</useMeatFrom>
-			<wildness>0.9</wildness>
 			<lifeExpectancy>10</lifeExpectancy>
 			<trainability>Intermediate</trainability>
 			<lifeStageAges>
@@ -108,7 +108,7 @@
 		</modExtensions>
 	</ThingDef>
 
-	<PawnKindDef ParentName="SK_AnimalKindBase">
+	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>Hiveguardsman</defName>
 		<label>hive guardsman</label>
 		<race>Hiveguardsman</race>
