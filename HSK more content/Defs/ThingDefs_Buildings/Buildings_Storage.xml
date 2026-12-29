@@ -61,5 +61,25 @@
 		</researchPrerequisites>
 		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
 	</ThingDef>
-
+    <AdaptiveStorage.GraphicsDef>
+        <defName>HMC_OneStackChestASF</defName>
+        <targetDef>HMC_OneStackChest</targetDef>
+        <graphics>
+            <li>
+                <minimumStackCount>0</minimumStackCount>
+                <graphicData>
+                    <texPath>Things/Building/Storage/OneStackChest</texPath>
+                    <graphicClass>Graphic_Single</graphicClass>
+                    <drawSize>(1,1)</drawSize>
+                    <drawRotated>false</drawRotated>
+                    <shaderType>CutoutComplex</shaderType>
+                    <shadowData>
+                        <volume>(0.7, 0.3, 0.7)</volume>
+                    </shadowData>
+                </graphicData>
+            </li>
+        </graphics>
+        <showContainedItems>false</showContainedItems>
+        <useDominantContentColor>false</useDominantContentColor>
+    </AdaptiveStorage.GraphicsDef>
 </Defs>
